@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/fullscreenclock.tsx","./src/components/settingsview.tsx","./src/components/statsview.tsx","./src/components/timerview.tsx","./src/utils/audio.ts","./src/utils/storage.ts","./src/utils/time.ts"],"version":"5.8.3"}
